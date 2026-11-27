@@ -1,5 +1,7 @@
 # 📄 Chat with your PDF (RAG Chatbot)
 
+![App screenshot](screenshot.png)
+
 A Retrieval-Augmented Generation (RAG) app that answers questions about your
 own PDF files and shows the source pages it used.
 
